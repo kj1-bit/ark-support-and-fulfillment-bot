@@ -245,6 +245,22 @@
     "enabled": true
   },
   {
+    "id": "autumn-drakeling",
+    "name": "Autumn Drakeling",
+    "aliases": [],
+    "blueprint": "/Game/ASA/Dinos/ShoulderDragon/ShoulderDragon_Character_BP_Autumn.ShoulderDragon_Character_BP_Autumn",
+    "tameable": true,
+    "supportsGender": true,
+    "saddleApplicable": false,
+    "sourceMod": "Fantastic Tames",
+    "requiresDlc": true,
+    "dlcName": "ARK Fantastic Tames - Drakeling",
+    "deliveryMode": "pair",
+    "entityId": "ShoulderDragon_Character_BP_Autumn_C",
+    "acquisition": "standard",
+    "enabled": true
+  },
+  {
     "id": "baryonyx",
     "name": "Baryonyx",
     "aliases": [
@@ -1449,6 +1465,22 @@
     "requiresDlc": false
   },
   {
+    "id": "khoron",
+    "name": "Khoron",
+    "aliases": [],
+    "blueprint": "/Game/Dragontopia/Dragons/Hydra/DracoHydra_Character_BP.DracoHydra_Character_BP",
+    "tameable": true,
+    "supportsGender": true,
+    "saddleApplicable": true,
+    "sourceMod": "Dragontopia",
+    "requiresDlc": true,
+    "dlcName": "ARK: Dragontopia",
+    "deliveryMode": "pair",
+    "entityId": "DracoHydra_Character_BP_C",
+    "acquisition": "standard",
+    "enabled": true
+  },
+  {
     "id": "lumina",
     "name": "Lumina",
     "aliases": [],
@@ -1836,6 +1868,24 @@
     "enabled": true
   },
   {
+    "id": "nanuqo",
+    "name": "Nanuqo",
+    "aliases": [
+      "ice dragon"
+    ],
+    "blueprint": "/Game/Dragontopia/Dragons/Classic/Ice/ClassicDragon_Ice_Character_BP.ClassicDragon_Ice_Character_BP",
+    "tameable": true,
+    "supportsGender": true,
+    "saddleApplicable": true,
+    "sourceMod": "Dragontopia",
+    "requiresDlc": true,
+    "dlcName": "ARK: Dragontopia",
+    "deliveryMode": "pair",
+    "entityId": "ClassicDragon_Ice_Character_BP_C",
+    "acquisition": "standard",
+    "enabled": true
+  },
+  {
     "id": "oasisaur",
     "name": "Oasisaur",
     "aliases": [],
@@ -2179,6 +2229,24 @@
     "requiresDlc": false
   },
   {
+    "id": "pyraxus",
+    "name": "Pyraxus",
+    "aliases": [
+      "fire dragon"
+    ],
+    "blueprint": "/Game/Dragontopia/Dragons/Classic/Fire/ClassicDragon_Fire_Character_BP.ClassicDragon_Fire_Character_BP",
+    "tameable": true,
+    "supportsGender": true,
+    "saddleApplicable": true,
+    "sourceMod": "Dragontopia",
+    "requiresDlc": true,
+    "dlcName": "ARK: Dragontopia",
+    "deliveryMode": "pair",
+    "entityId": "ClassicDragon_Fire_Character_BP_C",
+    "acquisition": "standard",
+    "enabled": true
+  },
+  {
     "id": "pyromane",
     "name": "Pyromane",
     "aliases": [
@@ -2195,6 +2263,22 @@
     "dlcName": "ARK Fantastic Tames - Pyromane",
     "enabled": true,
     "deliveryMode": "pair"
+  },
+  {
+    "id": "qilin",
+    "name": "Qilin",
+    "aliases": [],
+    "blueprint": "/Game/Dragontopia/Dragons/Qilin/Qilin_Character_BP.Qilin_Character_BP",
+    "tameable": true,
+    "supportsGender": true,
+    "saddleApplicable": true,
+    "sourceMod": "Dragontopia",
+    "requiresDlc": true,
+    "dlcName": "ARK: Dragontopia",
+    "deliveryMode": "pair",
+    "entityId": "Qilin_Character_BP_C",
+    "acquisition": "standard",
+    "enabled": true
   },
   {
     "id": "quetzal",
@@ -2406,6 +2490,24 @@
     "enabled": true
   },
   {
+    "id": "silvanor",
+    "name": "Silvanor",
+    "aliases": [
+      "grass dragon"
+    ],
+    "blueprint": "/Game/Dragontopia/Dragons/Classic/Grass/ClassicDragon_Grass_Character_BP.ClassicDragon_Grass_Character_BP",
+    "tameable": true,
+    "supportsGender": true,
+    "saddleApplicable": true,
+    "sourceMod": "Dragontopia",
+    "requiresDlc": true,
+    "dlcName": "ARK: Dragontopia",
+    "deliveryMode": "pair",
+    "entityId": "ClassicDragon_Grass_Character_BP_C",
+    "acquisition": "standard",
+    "enabled": true
+  },
+  {
     "id": "sinomacrops",
     "name": "Sinomacrops",
     "aliases": [],
@@ -2467,6 +2569,22 @@
     "requiresDlc": false
   },
   {
+    "id": "spring-drakeling",
+    "name": "Spring Drakeling",
+    "aliases": [],
+    "blueprint": "/Game/ASA/Dinos/ShoulderDragon/ShoulderDragon_Character_BP_Spring.ShoulderDragon_Character_BP_Spring",
+    "tameable": true,
+    "supportsGender": true,
+    "saddleApplicable": false,
+    "sourceMod": "Fantastic Tames",
+    "requiresDlc": true,
+    "dlcName": "ARK Fantastic Tames - Drakeling",
+    "deliveryMode": "pair",
+    "entityId": "ShoulderDragon_Character_BP_Spring_C",
+    "acquisition": "standard",
+    "enabled": true
+  },
+  {
     "id": "stegosaurus",
     "name": "Stegosaurus",
     "aliases": [
@@ -2480,6 +2598,22 @@
     "enabled": true,
     "deliveryMode": "pair",
     "requiresDlc": false
+  },
+  {
+    "id": "summer-drakeling",
+    "name": "Summer Drakeling",
+    "aliases": [],
+    "blueprint": "/Game/ASA/Dinos/ShoulderDragon/ShoulderDragon_Character_BP_Summer.ShoulderDragon_Character_BP_Summer",
+    "tameable": true,
+    "supportsGender": true,
+    "saddleApplicable": false,
+    "sourceMod": "Fantastic Tames",
+    "requiresDlc": true,
+    "dlcName": "ARK Fantastic Tames - Drakeling",
+    "deliveryMode": "pair",
+    "entityId": "ShoulderDragon_Character_BP_Summer_C",
+    "acquisition": "standard",
+    "enabled": true
   },
   {
     "id": "tapejara",
@@ -2835,6 +2969,24 @@
     "enabled": true
   },
   {
+    "id": "vitryon",
+    "name": "Vitryon",
+    "aliases": [
+      "crystal dragon"
+    ],
+    "blueprint": "/Game/Dragontopia/Dragons/Classic/Crystal/ClassicDragon_Crystal_Character_BP.ClassicDragon_Crystal_Character_BP",
+    "tameable": true,
+    "supportsGender": true,
+    "saddleApplicable": true,
+    "sourceMod": "Dragontopia",
+    "requiresDlc": true,
+    "dlcName": "ARK: Dragontopia",
+    "deliveryMode": "pair",
+    "entityId": "ClassicDragon_Crystal_Character_BP_C",
+    "acquisition": "standard",
+    "enabled": true
+  },
+  {
     "id": "voidwyrm",
     "name": "Voidwyrm",
     "aliases": [],
@@ -2878,6 +3030,22 @@
     "requiresDlc": false
   },
   {
+    "id": "winter-drakeling",
+    "name": "Winter Drakeling",
+    "aliases": [],
+    "blueprint": "/Game/ASA/Dinos/ShoulderDragon/ShoulderDragon_Character_BP_Winter.ShoulderDragon_Character_BP_Winter",
+    "tameable": true,
+    "supportsGender": true,
+    "saddleApplicable": false,
+    "sourceMod": "Fantastic Tames",
+    "requiresDlc": true,
+    "dlcName": "ARK Fantastic Tames - Drakeling",
+    "deliveryMode": "pair",
+    "entityId": "ShoulderDragon_Character_BP_Winter_C",
+    "acquisition": "standard",
+    "enabled": true
+  },
+  {
     "id": "woolly-rhino",
     "name": "Woolly Rhino",
     "aliases": [
@@ -2891,6 +3059,22 @@
     "enabled": true,
     "deliveryMode": "pair",
     "requiresDlc": false
+  },
+  {
+    "id": "xeranox",
+    "name": "Xeranox",
+    "aliases": [],
+    "blueprint": "/Game/Dragontopia/Dragons/XWing/XWing_Character_BP.XWing_Character_BP",
+    "tameable": true,
+    "supportsGender": true,
+    "saddleApplicable": true,
+    "sourceMod": "Dragontopia",
+    "requiresDlc": true,
+    "dlcName": "ARK: Dragontopia",
+    "deliveryMode": "pair",
+    "entityId": "XWing_Character_BP_C",
+    "acquisition": "standard",
+    "enabled": true
   },
   {
     "id": "xiphactinus",
@@ -2936,5 +3120,21 @@
     "enabled": true,
     "deliveryMode": "pair",
     "requiresDlc": false
+  },
+  {
+    "id": "zuffin",
+    "name": "Zuffin",
+    "aliases": [],
+    "blueprint": "/Game/Dragontopia/Dragons/Porcupine/DracoPorcupine_Character_BP.DracoPorcupine_Character_BP",
+    "tameable": true,
+    "supportsGender": true,
+    "saddleApplicable": false,
+    "sourceMod": "Dragontopia",
+    "requiresDlc": true,
+    "dlcName": "ARK: Dragontopia",
+    "deliveryMode": "pair",
+    "entityId": "DracoPorcupine_Character_BP_C",
+    "acquisition": "standard",
+    "enabled": true
   }
 ]
